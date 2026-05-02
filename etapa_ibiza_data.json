@@ -1,0 +1,159 @@
+{
+  "_info": "Etapa 1 Ibiza 2026 - 3 categorias, 3 grupos, 5 duplas por grupo. Preencher após sorteio.",
+  "oro": {
+    "grupos": [
+      {
+        "nome": "Grupo A",
+        "equipes": ["Gustavo / Miquel", "Mario / Mario", "Hernán / Falk", "Bocha / Frank", "Edu Baquero / Robert Rebull"],
+        "partidas": [
+          { "local": 0, "visit": 1, "p_local": null, "p_visit": null },
+          { "local": 2, "visit": 3, "p_local": null, "p_visit": null },
+          { "local": 4, "visit": 0, "p_local": null, "p_visit": null },
+          { "local": 1, "visit": 2, "p_local": null, "p_visit": null },
+          { "local": 3, "visit": 4, "p_local": null, "p_visit": null },
+          { "local": 0, "visit": 3, "p_local": null, "p_visit": null },
+          { "local": 1, "visit": 4, "p_local": null, "p_visit": null },
+          { "local": 2, "visit": 0, "p_local": null, "p_visit": null },
+          { "local": 3, "visit": 1, "p_local": null, "p_visit": null },
+          { "local": 4, "visit": 2, "p_local": null, "p_visit": null }
+        ]
+      },
+      {
+        "nome": "Grupo B",
+        "equipes": ["Pablo / Carlos", "Kaue / Joel", "Yan / Jorge", "Líder / Faurlin", "Flavio / Enzo"],
+        "partidas": [
+          { "local": 0, "visit": 1, "p_local": null, "p_visit": null },
+          { "local": 2, "visit": 3, "p_local": null, "p_visit": null },
+          { "local": 4, "visit": 0, "p_local": null, "p_visit": null },
+          { "local": 1, "visit": 2, "p_local": null, "p_visit": null },
+          { "local": 3, "visit": 4, "p_local": null, "p_visit": null },
+          { "local": 0, "visit": 3, "p_local": null, "p_visit": null },
+          { "local": 1, "visit": 4, "p_local": null, "p_visit": null },
+          { "local": 2, "visit": 0, "p_local": null, "p_visit": null },
+          { "local": 3, "visit": 1, "p_local": null, "p_visit": null },
+          { "local": 4, "visit": 2, "p_local": null, "p_visit": null }
+        ]
+      },
+      {
+        "nome": "Grupo C",
+        "equipes": ["Daine / Michael", "Amalfitano / Robert", "Mathias / Alejandro", "Julen / Emma", "Ayrton / Jonatahan"],
+        "partidas": [
+          { "local": 0, "visit": 1, "p_local": null, "p_visit": null },
+          { "local": 2, "visit": 3, "p_local": null, "p_visit": null },
+          { "local": 4, "visit": 0, "p_local": null, "p_visit": null },
+          { "local": 1, "visit": 2, "p_local": null, "p_visit": null },
+          { "local": 3, "visit": 4, "p_local": null, "p_visit": null },
+          { "local": 0, "visit": 3, "p_local": null, "p_visit": null },
+          { "local": 1, "visit": 4, "p_local": null, "p_visit": null },
+          { "local": 2, "visit": 0, "p_local": null, "p_visit": null },
+          { "local": 3, "visit": 1, "p_local": null, "p_visit": null },
+          { "local": 4, "visit": 2, "p_local": null, "p_visit": null }
+        ]
+      }
+    ]
+  },
+  "plata": {
+    "grupos": [
+      {
+        "nome": "Grupo A",
+        "equipes": ["Germán / Andrés", "Giorgi / Ivan", "João / Enric", "Nestor / David", "Tomás / Iather"],
+        "partidas": [
+          { "local": 0, "visit": 1, "p_local": null, "p_visit": null },
+          { "local": 2, "visit": 3, "p_local": null, "p_visit": null },
+          { "local": 4, "visit": 0, "p_local": null, "p_visit": null },
+          { "local": 1, "visit": 2, "p_local": null, "p_visit": null },
+          { "local": 3, "visit": 4, "p_local": null, "p_visit": null },
+          { "local": 0, "visit": 3, "p_local": null, "p_visit": null },
+          { "local": 1, "visit": 4, "p_local": null, "p_visit": null },
+          { "local": 2, "visit": 0, "p_local": null, "p_visit": null },
+          { "local": 3, "visit": 1, "p_local": null, "p_visit": null },
+          { "local": 4, "visit": 2, "p_local": null, "p_visit": null }
+        ]
+      },
+      {
+        "nome": "Grupo B",
+        "equipes": ["Bartosz / Andrea", "Fernando / Felipe", "Kaique / Michael", "Ricca / Francesco", "Rafael / Andrew"],
+        "partidas": [
+          { "local": 0, "visit": 1, "p_local": null, "p_visit": null },
+          { "local": 2, "visit": 3, "p_local": null, "p_visit": null },
+          { "local": 4, "visit": 0, "p_local": null, "p_visit": null },
+          { "local": 1, "visit": 2, "p_local": null, "p_visit": null },
+          { "local": 3, "visit": 4, "p_local": null, "p_visit": null },
+          { "local": 0, "visit": 3, "p_local": null, "p_visit": null },
+          { "local": 1, "visit": 4, "p_local": null, "p_visit": null },
+          { "local": 2, "visit": 0, "p_local": null, "p_visit": null },
+          { "local": 3, "visit": 1, "p_local": null, "p_visit": null },
+          { "local": 4, "visit": 2, "p_local": null, "p_visit": null }
+        ]
+      },
+      {
+        "nome": "Grupo C",
+        "equipes": ["Dino / Jonathan", "Bruno / Luis", "Willian / Matteo", "Fernando / Andrey", "Dupla C5"],
+        "partidas": [
+          { "local": 0, "visit": 1, "p_local": null, "p_visit": null },
+          { "local": 2, "visit": 3, "p_local": null, "p_visit": null },
+          { "local": 4, "visit": 0, "p_local": null, "p_visit": null },
+          { "local": 1, "visit": 2, "p_local": null, "p_visit": null },
+          { "local": 3, "visit": 4, "p_local": null, "p_visit": null },
+          { "local": 0, "visit": 3, "p_local": null, "p_visit": null },
+          { "local": 1, "visit": 4, "p_local": null, "p_visit": null },
+          { "local": 2, "visit": 0, "p_local": null, "p_visit": null },
+          { "local": 3, "visit": 1, "p_local": null, "p_visit": null },
+          { "local": 4, "visit": 2, "p_local": null, "p_visit": null }
+        ]
+      }
+    ]
+  },
+  "bronce": {
+    "grupos": [
+      {
+        "nome": "Grupo A",
+        "equipes": ["Albert / Bruno", "Francisco / Jorge", "Patrizio / Oscar", "Maxi / Juan", "Lorenzo / Francesco"],
+        "partidas": [
+          { "local": 0, "visit": 1, "p_local": null, "p_visit": null },
+          { "local": 2, "visit": 3, "p_local": null, "p_visit": null },
+          { "local": 4, "visit": 0, "p_local": null, "p_visit": null },
+          { "local": 1, "visit": 2, "p_local": null, "p_visit": null },
+          { "local": 3, "visit": 4, "p_local": null, "p_visit": null },
+          { "local": 0, "visit": 3, "p_local": null, "p_visit": null },
+          { "local": 1, "visit": 4, "p_local": null, "p_visit": null },
+          { "local": 2, "visit": 0, "p_local": null, "p_visit": null },
+          { "local": 3, "visit": 1, "p_local": null, "p_visit": null },
+          { "local": 4, "visit": 2, "p_local": null, "p_visit": null }
+        ]
+      },
+      {
+        "nome": "Grupo B",
+        "equipes": ["Bruno / Dani", "Gerard / Miguel", "Daniel / Martí", "Gutiery / Gustavo", "Sergio / Manuel"],
+        "partidas": [
+          { "local": 0, "visit": 1, "p_local": null, "p_visit": null },
+          { "local": 2, "visit": 3, "p_local": null, "p_visit": null },
+          { "local": 4, "visit": 0, "p_local": null, "p_visit": null },
+          { "local": 1, "visit": 2, "p_local": null, "p_visit": null },
+          { "local": 3, "visit": 4, "p_local": null, "p_visit": null },
+          { "local": 0, "visit": 3, "p_local": null, "p_visit": null },
+          { "local": 1, "visit": 4, "p_local": null, "p_visit": null },
+          { "local": 2, "visit": 0, "p_local": null, "p_visit": null },
+          { "local": 3, "visit": 1, "p_local": null, "p_visit": null },
+          { "local": 4, "visit": 2, "p_local": null, "p_visit": null }
+        ]
+      },
+      {
+        "nome": "Grupo C",
+        "equipes": ["Albert / Andrew", "Jan / Bruno", "Gabriel / Alejandro", "Davide / Salvador", "Alejandro / Vinicius"],
+        "partidas": [
+          { "local": 0, "visit": 1, "p_local": null, "p_visit": null },
+          { "local": 2, "visit": 3, "p_local": null, "p_visit": null },
+          { "local": 4, "visit": 0, "p_local": null, "p_visit": null },
+          { "local": 1, "visit": 2, "p_local": null, "p_visit": null },
+          { "local": 3, "visit": 4, "p_local": null, "p_visit": null },
+          { "local": 0, "visit": 3, "p_local": null, "p_visit": null },
+          { "local": 1, "visit": 4, "p_local": null, "p_visit": null },
+          { "local": 2, "visit": 0, "p_local": null, "p_visit": null },
+          { "local": 3, "visit": 1, "p_local": null, "p_visit": null },
+          { "local": 4, "visit": 2, "p_local": null, "p_visit": null }
+        ]
+      }
+    ]
+  }
+}
